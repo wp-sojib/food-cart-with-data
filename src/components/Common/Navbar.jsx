@@ -8,7 +8,7 @@ const Navbar = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="text-2xl font-bold text-gray-800">
-            Brand<span className="text-indigo-600">Name</span>
+            Food<span className="text-indigo-600">Cart</span>
           </Link>
 
           {/* Navigation Links */}
